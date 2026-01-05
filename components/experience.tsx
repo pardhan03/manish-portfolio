@@ -20,11 +20,13 @@ const experiences = [
     company: "Instaastro",
     period: "March 2025 – Present",
     responsibilities: [
-      "Developed an interactive 'Story' feature to enhance user engagement and daily content consumption.",
-      "Implemented in-app notification permission handling to prompt users and improve communication opt-in rates.",
       "Built a referral feature enabling astrologers to refer others, helping drive platform growth and user acquisition.",
-      "Collaborated closely with UI/UX designers to ensure seamless and intuitive user experiences.",
-      "Focused on responsive design to ensure smooth performance across a wide range of mobile devices."
+      "Implemented in-app notification permission handling to prompt users and improve communication opt-in rates.",
+      "Integrated CleverTap notifications, in-app campaigns, native displays, and analytics tracking.",
+      "Built an admin-driven NPS feedback system with dynamic rating labels, issue categories, and configurable validation rules.",
+      "Tracked structured feedback data in CleverTap to measure astrologer satisfaction and identify key problem areas.",
+      "Implemented consistent ringtone alerts for incoming Live Session Calls using existing call/chat ringtone logic.",
+      "Ensured reliable audio alerts across foreground, background, and live session states without affecting live streams."
     ],
     skills: ["React Native", "JavaScript", "UI/UX", "Responsive Design"],
   },
